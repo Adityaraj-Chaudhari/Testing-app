@@ -1,0 +1,251 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #fcfbf8;
+    color: #12261d;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+img,
+svg,
+video,
+iframe {
+    max-width: 100%;
+}
+
+input,
+select,
+textarea,
+button,
+[role='button'] {
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.fade-in {
+    animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        font-size: 15px;
+    }
+
+    header .h-16 {
+        height: 60px;
+    }
+
+    header [data-hotel-name] {
+        max-width: 150px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 16px;
+    }
+
+    header button .w-10 {
+        width: 36px;
+        height: 36px;
+    }
+
+    #mobile-menu {
+        max-height: calc(100vh - 60px);
+        overflow-y: auto;
+    }
+
+    #home-hero {
+        min-height: 680px;
+    }
+
+    #home-hero > img {
+        z-index: 0;
+        object-position: center center;
+    }
+
+    #home-hero > div[aria-hidden='true'] {
+        z-index: 1;
+        background: rgba(10, 22, 16, 0.62);
+    }
+
+    #home-hero > div.relative.z-10 {
+        z-index: 10;
+    }
+
+    #home-hero > div.relative {
+        width: 100%;
+        padding-top: 3.25rem;
+        padding-bottom: 3.25rem;
+    }
+
+    #home-hero > div.relative > div {
+        gap: 1.5rem;
+    }
+
+    #page-home h1,
+    #page-home h2,
+    #page-rooms h1,
+    #page-gallery h1,
+    #page-amenities h1,
+    #page-location h1,
+    #page-contact h1 {
+        overflow-wrap: anywhere;
+    }
+
+    #page-home h1 {
+        font-size: clamp(2rem, 10vw, 2.5rem);
+        line-height: 1.08;
+    }
+
+    #page-home > section:first-child [class*='col-span'] {
+        min-width: 0;
+        width: 100%;
+    }
+
+    #page-home > section:first-child [class*='rounded-full'] {
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    #page-home > section:first-child [class*='flex-wrap'] > a,
+    #page-home > section:first-child [class*='flex-wrap'] > button {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #home-quick-enquiry-form .grid,
+    #contact-whatsapp-form .grid,
+    #page-home > section:nth-child(2) > div,
+    #all-rooms-grid,
+    #gallery-grid,
+    #page-location [class*='lg:grid-cols-12'],
+    #page-contact [class*='lg:grid-cols-12'] {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    #home-quick-enquiry-form input,
+    #home-quick-enquiry-form select,
+    #contact-whatsapp-form input,
+    #contact-whatsapp-form select,
+    #contact-whatsapp-form textarea,
+    #home-quick-enquiry-form button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #home-quick-enquiry-form,
+    #contact-whatsapp-form {
+        min-width: 0;
+    }
+
+    #home-quick-enquiry-form [class*='p-6'],
+    #contact-whatsapp-form [class*='p-'] {
+        min-width: 0;
+    }
+
+    #gallery-filters {
+        width: 100%;
+    }
+
+    #gallery-filters button {
+        flex: 1 1 45%;
+        min-width: 0;
+    }
+
+    #policy-cancellation,
+    #policy-refund,
+    #policy-privacy,
+    #policy-terms,
+    .policy-panel {
+        overflow-wrap: anywhere;
+    }
+
+    #policies-section {
+        border-radius: 12px;
+        padding: 1.25rem;
+    }
+
+    #page-location iframe {
+        min-height: 280px;
+    }
+
+    footer [class*='grid-cols'],
+    footer [class*='flex-wrap'] {
+        min-width: 0;
+    }
+
+    footer .pt-6 {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #lightbox-modal {
+        padding: 0.5rem;
+    }
+
+    #lightbox-modal [class*='rounded-2xl'] {
+        max-height: calc(100vh - 1rem);
+    }
+}
+
+@media (max-width: 360px) {
+    #home-hero {
+        min-height: 640px;
+    }
+
+    #home-hero > img {
+        object-position: center top;
+    }
+
+    .px-4 {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+
+    header [data-hotel-name] {
+        max-width: 120px;
+    }
+
+    #page-home h1 {
+        font-size: 1.85rem;
+    }
+
+    #home-quick-enquiry-form [class*='p-6'],
+    #contact-whatsapp-form,
+    #policies-section {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
