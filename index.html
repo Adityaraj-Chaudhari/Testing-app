@@ -5,77 +5,81 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <meta name="description" content="Book a comfortable stay in Satara with direct WhatsApp enquiries, room tariffs, amenities, gallery, and location details." />
-    <meta name="theme-color" content="#12261d" />
-    <title>Satara Stay | Hotel Rooms & Direct WhatsApp Enquiry in Satara</title>
-    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="Book GYPSY Abode Pool Villa, a luxury 3 BHK heated-pool private villa in Bhilar, Panchgani. Check availability directly on WhatsApp." />
+    <meta name="theme-color" content="#1A362D" />
+    <title>GYPSY Abode Pool Villa | Luxury 3 BHK Villa in Panchgani</title>
+    <link rel="canonical" href="https://gypsyabode.in/" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='20' fill='%231A362D'/&gt;&lt;text x='50' y='66' font-size='48' text-anchor='middle' fill='%23C5A059' font-family='serif'&gt;GA&lt;/text&gt;&lt;/svg&gt;" />
 
     <!-- Google Fonts for Editorial Hospitality Look -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-    <!-- Compiled Tailwind CSS -->
-    <link rel="stylesheet" href="./css/dist.css" />
 
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
 
     <link rel="stylesheet" href="./css/style.css" />
     <script src="./js/main.js" defer></script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"LodgingBusiness","name":"GYPSY Abode Pool Villa","description":"Luxury 3 BHK heated private pool villa in Bhilar, Panchgani","address":{"@type":"PostalAddress","streetAddress":"Bhilar, Panchgani–Mahabaleshwar Road","addressLocality":"Panchgani","addressRegion":"Maharashtra","addressCountry":"IN"},"telephone":"+91-98765-43210","email":"bookings@gypsyabode.in","priceRange":"INR","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"129","bestRating":"5"}}
+    </script>
 </head>
 <body class="bg-ivory-50 text-forest-900 antialiased selection:bg-terracotta-500/20 selection:text-forest-900">
 
-    <!-- Top Notice Banner: Option A Static Site & Razorpay Payment Link Info -->
-    <div class="bg-forest-900 text-ivory-100 text-xs py-2 px-4 border-b border-forest-800">
+    <!-- Top Announcement Bar -->
+    <div id="announcement-strip" class="relative bg-forest-900 text-ivory-100 text-xs py-2 px-12 border-b border-forest-800">
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <p class="flex items-center gap-2">
                 <i data-lucide="shield-check" class="w-3.5 h-3.5 text-terracotta-500 shrink-0"></i>
-                <span>Direct enquiries via Call or WhatsApp • Staff confirm availability &amp; share an official Razorpay payment link for advance</span>
+                <span>Christmas &amp; New Year Dates Filling Fast — Inquire Direct on WhatsApp for Best Rates</span>
             </p>
             <div class="flex items-center gap-4 text-ivory-200">
-                <a href="tel:+912162234890" class="hover:text-white transition flex items-center gap-1">
-                    <i data-lucide="phone" class="w-3 h-3"></i> +91 2162 234 890
+                <a data-call-villa href="#" class="hover:text-white transition flex items-center gap-1">
+                    <i data-lucide="phone" class="w-3 h-3"></i> <span data-villa-phone>+91 98765 43210</span>
                 </a>
                 <a id="topbar-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-1 font-medium text-emerald-300">
                     <i data-lucide="message-circle" class="w-3 h-3"></i> WhatsApp Desk
                 </a>
             </div>
         </div>
+        <button id="dismiss-announcement" type="button" aria-label="Dismiss announcement" class="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 inline-flex items-center justify-center text-lg">&times;</button>
     </div>
 
     <!-- Sticky Navigation Header (6 Static Pages) -->
     <header class="sticky top-0 z-40 bg-ivory-50/95 backdrop-blur border-b border-ivory-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
-                <!-- Brand Mark (No specific hotel name) -->
+                <!-- Villa brand mark -->
                 <button type="button" onclick="window.navigateTo('home')" class="flex items-center gap-3 min-h-[44px] text-left group cursor-pointer">
                     <div class="w-10 h-10 rounded-xl bg-forest-900 text-ivory-50 flex items-center justify-center shadow-sm group-hover:bg-forest-800 transition">
                         <i data-lucide="compass" class="w-5 h-5 text-terracotta-500"></i>
                     </div>
                     <div>
-                        <span data-hotel-name class="font-display text-lg font-bold tracking-tight text-forest-900 block leading-none">Satara Stay</span>
-                        <span class="text-[11px] uppercase tracking-widest text-forest-600 font-medium">Satara, Maharashtra</span>
+                        <span data-hotel-name class="font-display text-lg font-bold tracking-tight text-forest-900 block leading-none">GYPSY Abode Pool Villa</span>
+                        <span class="text-[11px] uppercase tracking-widest text-forest-600 font-medium">Bhilar · Panchgani</span>
                     </div>
                 </button>
 
                 <!-- Desktop Navigation -->
                 <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-1">
-                    <button type="button" data-nav="home" onclick="window.navigateTo('home')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Home</button>
-                    <button type="button" data-nav="rooms" onclick="window.navigateTo('rooms')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Rooms</button>
+                    <a href="#the-villa" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">The Villa</a>
+                    <button type="button" data-nav="rooms" onclick="window.navigateTo('rooms')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Stay &amp; Tariff</button>
                     <button type="button" data-nav="gallery" onclick="window.navigateTo('gallery')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Gallery</button>
-                    <button type="button" data-nav="amenities" onclick="window.navigateTo('amenities')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Amenities &amp; Policies</button>
+                    <button type="button" data-nav="reviews" onclick="window.navigateTo('reviews')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Reviews</button>
+                    <button type="button" data-nav="guide" onclick="window.navigateTo('guide')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Panchgani Guide</button>
+                    <button type="button" data-nav="amenities" onclick="window.navigateTo('amenities')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Amenities</button>
+                    <button type="button" data-nav="policies" onclick="window.navigateTo('policies')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Policies</button>
                     <button type="button" data-nav="location" onclick="window.navigateTo('location')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Location</button>
-                    <button type="button" data-nav="contact" onclick="window.navigateTo('contact')" class="nav-link px-3.5 py-2 rounded-lg text-sm transition cursor-pointer">Contact</button>
                 </nav>
 
                 <!-- Primary Action Buttons -->
                 <div class="hidden sm:flex items-center gap-2.5">
-                    <a href="tel:+912162234890" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 min-h-[40px] rounded-xl border border-forest-800/20 text-forest-900 text-xs font-semibold hover:bg-ivory-100 transition">
+                    <a data-call-villa href="#" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 min-h-[40px] rounded-xl border border-forest-800/20 text-forest-900 text-xs font-semibold hover:bg-ivory-100 transition">
                         <i data-lucide="phone-call" class="w-3.5 h-3.5 text-terracotta-600"></i>
-                        Call Desk
+                        Call Villa
                     </a>
                     <a id="header-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 min-h-[40px] rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-semibold shadow-sm transition">
                         <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
-                        WhatsApp Enquiry
+                        Check Availability
                     </a>
                 </div>
 
@@ -88,14 +92,17 @@
 
         <!-- Mobile Drawer Menu -->
         <div id="mobile-menu" class="hidden lg:hidden bg-ivory-50 border-b border-ivory-200 px-4 py-4 space-y-1">
-            <button type="button" data-mobile-nav="home" onclick="window.navigateTo('home'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Home</button>
-            <button type="button" data-mobile-nav="rooms" onclick="window.navigateTo('rooms'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Rooms</button>
+            <a href="#the-villa" onclick="window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">The Villa</a>
+            <button type="button" data-mobile-nav="rooms" onclick="window.navigateTo('rooms'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Stay &amp; Tariff</button>
             <button type="button" data-mobile-nav="gallery" onclick="window.navigateTo('gallery'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Gallery</button>
-            <button type="button" data-mobile-nav="amenities" onclick="window.navigateTo('amenities'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Amenities &amp; Policies</button>
+            <button type="button" data-mobile-nav="reviews" onclick="window.navigateTo('reviews'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Reviews</button>
+            <button type="button" data-mobile-nav="guide" onclick="window.navigateTo('guide'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Panchgani Guide</button>
+            <button type="button" data-mobile-nav="amenities" onclick="window.navigateTo('amenities'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Amenities</button>
+            <button type="button" data-mobile-nav="policies" onclick="window.navigateTo('policies'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Policies</button>
             <button type="button" data-mobile-nav="location" onclick="window.navigateTo('location'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Location</button>
             <button type="button" data-mobile-nav="contact" onclick="window.navigateTo('contact'); window.toggleMobileMenu(false);" class="mobile-nav-link w-full text-left px-3 py-2.5 min-h-[44px] rounded-lg text-sm font-medium text-forest-900 hover:bg-ivory-100">Contact</button>
             <div class="pt-3 flex gap-2 border-t border-ivory-200">
-                <a href="tel:+912162234890" class="flex-1 text-center py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-xl border border-forest-900/20 text-xs font-semibold text-forest-900">Call +91 2162 234 890</a>
+                <a data-call-villa href="#" class="flex-1 text-center py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-xl border border-forest-900/20 text-xs font-semibold text-forest-900">Call Villa</a>
                 <a id="mobile-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-xl bg-whatsapp-500 text-xs font-semibold text-white">WhatsApp</a>
             </div>
         </div>
@@ -107,10 +114,10 @@
     <!-- ===================================================================== -->
     <div id="page-home" class="page-view block fade-in">
         <!-- Hero Section -->
-        <section id="home-hero" class="relative bg-forest-950 text-ivory-50 overflow-hidden isolate">
+        <section id="the-villa" class="home-hero relative bg-forest-950 text-ivory-50 overflow-hidden isolate">
             <img
-                src="./images/hero.svg"
-                alt="Courtyard and rooms in Satara, Maharashtra"
+                src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1600&q=80"
+                alt="Luxury private villa pool in Panchgani"
                 class="absolute inset-0 z-0 w-full h-full object-cover object-center opacity-35 pointer-events-none select-none"
                 loading="eager"
                 fetchpriority="high"
@@ -122,25 +129,25 @@
                     <div class="lg:col-span-7 space-y-6">
                         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-ivory-100">
                             <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta-500"></i>
-                            Satara, Maharashtra • Near Ajinkyatara &amp; NH-48
+                            Bhilar · Panchgani–Mahabaleshwar Road
                         </div>
                         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
-                            Calm Sahyadri Comfort in the Heart of Satara.
+                            Slow mornings. Mountain memories.
                         </h1>
                         <p class="text-base sm:text-lg text-ivory-200 max-w-2xl leading-relaxed">
-                            Spacious rooms, warm Deccan hospitality, and easy access to Ajinkyatara Fort, Kaas Plateau, Thoseghar, and Sajjangad. Enquire directly by phone or WhatsApp—our team confirms availability and shares an official Razorpay payment link for your advance.
+                            A refined 3 BHK private villa with a temperature-controlled heated pool, valley views, and warm Sahyadri hospitality.
                         </p>
                         <div class="flex flex-wrap gap-3 pt-2">
                             <a id="hero-whatsapp-cta" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-sm font-semibold shadow-lg transition">
                                 <i data-lucide="message-circle" class="w-4 h-4"></i>
-                                Enquire on WhatsApp
+                                Book Direct on WhatsApp
                             </a>
-                            <a href="tel:+919765432109" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-forest-950 hover:bg-ivory-100 text-sm font-semibold transition">
+                            <a data-call-villa href="#" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-forest-950 hover:bg-ivory-100 text-sm font-semibold transition">
                                 <i data-lucide="phone-call" class="w-4 h-4 text-terracotta-600"></i>
-                                Call +91 97654 32109
+                                Call <span data-villa-phone>+91 98765 43210</span>
                             </a>
                             <button type="button" onclick="window.navigateTo('rooms')" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-white/25 text-white hover:bg-white/10 text-sm font-semibold transition cursor-pointer">
-                                Explore Rooms &amp; Tariffs
+                                Explore the Villa
                             </button>
                         </div>
                     </div>
@@ -150,7 +157,7 @@
                         <div class="bg-ivory-50 text-forest-900 rounded-2xl p-6 sm:p-7 shadow-2xl border border-ivory-200">
                             <div class="flex items-center justify-between mb-4">
                                 <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta-600">Direct Front Desk</span>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-terracotta-600">4.9★ · 129+ Google Reviews</span>
                                     <h2 class="text-xl font-bold text-forest-900">Quick Availability Check</h2>
                                 </div>
                                 <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-semibold">WhatsApp Ready</span>
@@ -177,10 +184,8 @@
                                     <div>
                                         <label for="quick-room" class="block text-xs font-semibold text-forest-800 mb-1">Room Type</label>
                                         <select id="quick-room" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-ivory-300 text-sm focus:outline-none focus:border-forest-700">
-                                            <option value="Sahyadri Deluxe Room">Sahyadri Deluxe Room</option>
-                                            <option value="Fort View Heritage Room">Fort View Heritage Room</option>
-                                            <option value="Courtyard Family Suite">Courtyard Family Suite</option>
-                                            <option value="Plateau Executive Twin">Plateau Executive Twin</option>
+                                        <option value="Entire 3 BHK Private Villa — Weekday">Entire 3 BHK — Weekday</option>
+                                        <option value="Entire 3 BHK Private Villa — Weekend / Holiday">Entire 3 BHK — Weekend / Holiday</option>
                                         </select>
                                     </div>
                                     <div>
@@ -209,8 +214,8 @@
                         <i data-lucide="car" class="w-4 h-4 text-terracotta-500"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-bold text-forest-900">On-Site Parking</h3>
-                        <p class="text-xs text-forest-700">Convenient arrival for cars &amp; highway travellers</p>
+                        <h3 class="text-sm font-bold text-forest-900">Private Parking</h3>
+                        <p class="text-xs text-forest-700">Secure on-site parking for families and groups</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-3">
@@ -218,8 +223,8 @@
                         <i data-lucide="wifi" class="w-4 h-4 text-terracotta-500"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-bold text-forest-900">Complimentary Wi-Fi</h3>
-                        <p class="text-xs text-forest-700">Reliable connectivity across rooms &amp; lounge</p>
+                        <h3 class="text-sm font-bold text-forest-900">Temperature-Controlled Pool</h3>
+                        <p class="text-xs text-forest-700">A heated private pool for every season</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-3">
@@ -227,8 +232,8 @@
                         <i data-lucide="utensils" class="w-4 h-4 text-terracotta-500"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-bold text-forest-900">Fresh Local Breakfast</h3>
-                        <p class="text-xs text-forest-700">Hot morning meals &amp; Sahyadri tea service</p>
+                        <h3 class="text-sm font-bold text-forest-900">Pure-Veg 3 BHK</h3>
+                        <p class="text-xs text-forest-700">Three spacious bedrooms for 8–12 guests</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-3">
@@ -236,8 +241,8 @@
                         <i data-lucide="link" class="w-4 h-4 text-terracotta-500"></i>
                     </div>
                     <div>
-                        <h3 class="text-sm font-bold text-forest-900">Razorpay Payment Link</h3>
-                        <p class="text-xs text-forest-700">Official link shared after staff confirmation</p>
+                        <h3 class="text-sm font-bold text-forest-900">Dedicated Caretaker</h3>
+                        <p class="text-xs text-forest-700">Warm local assistance throughout your stay</p>
                     </div>
                 </div>
             </div>
@@ -246,10 +251,10 @@
         <!-- How Reservation & Payment Link Works (3 Simple Steps) -->
         <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-2xl mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Simple &amp; Transparent</span>
-                <h2 class="text-3xl sm:text-4xl font-bold text-forest-900 mt-1">How Booking Works</h2>
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Direct &amp; Personal</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-forest-900 mt-1">How Your Stay Begins</h2>
                 <p class="text-sm sm:text-base text-forest-700 mt-2">
-                    We keep reservations personal and clear. There is no automated cart or live calendar on this website.
+                    Enquire directly and the villa team will confirm the best dates and package for your group.
                 </p>
             </div>
             <div class="grid md:grid-cols-3 gap-6">
@@ -257,21 +262,21 @@
                     <div class="w-9 h-9 rounded-full bg-terracotta-500/15 text-terracotta-700 font-bold text-sm flex items-center justify-center mb-4">1</div>
                     <h3 class="text-lg font-bold text-forest-900 mb-2">Call or Enquire on WhatsApp</h3>
                     <p class="text-sm text-forest-700 leading-relaxed">
-                        Share your check-in and check-out dates, preferred room category, and guest count with our Satara desk.
+                        Share your check-in, check-out and guest count to enquire for the complete villa.
                     </p>
                 </div>
                 <div class="bg-white rounded-2xl p-6 border border-ivory-200 shadow-sm">
                     <div class="w-9 h-9 rounded-full bg-terracotta-500/15 text-terracotta-700 font-bold text-sm flex items-center justify-center mb-4">2</div>
-                    <h3 class="text-lg font-bold text-forest-900 mb-2">Staff Confirm Availability</h3>
+                        <h3 class="text-lg font-bold text-forest-900 mb-2">Villa Team Confirms Availability</h3>
                     <p class="text-sm text-forest-700 leading-relaxed">
-                        Our front-desk team checks room availability, confirms the tariff breakdown, and answers any travel questions.
+                        The villa team checks your dates, group size and preferred package before sharing the best available tariff.
                     </p>
                 </div>
                 <div class="bg-white rounded-2xl p-6 border border-ivory-200 shadow-sm">
                     <div class="w-9 h-9 rounded-full bg-terracotta-500/15 text-terracotta-700 font-bold text-sm flex items-center justify-center mb-4">3</div>
-                    <h3 class="text-lg font-bold text-forest-900 mb-2">Pay Advance via Razorpay Link</h3>
+                    <h3 class="text-lg font-bold text-forest-900 mb-2">Confirm Your Private Villa Stay</h3>
                     <p class="text-sm text-forest-700 leading-relaxed">
-                        Once confirmed by staff, complete your advance payment using the official Razorpay payment link shared directly with you.
+                        Once availability is confirmed, the caretaker or booking team will share the agreed advance and stay details directly.
                     </p>
                 </div>
             </div>
@@ -282,11 +287,11 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
                     <div>
-                        <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Accommodation</span>
-                        <h2 class="text-3xl sm:text-4xl font-bold text-forest-900 mt-1">Rooms &amp; Starting Tariffs</h2>
+                        <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Entire Property</span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-forest-900 mt-1">Stay &amp; Villa Packages</h2>
                     </div>
                     <button type="button" onclick="window.navigateTo('rooms')" class="inline-flex items-center gap-1.5 py-2.5 px-3 -mx-3 sm:mx-0 rounded-xl min-h-[44px] text-sm font-semibold text-forest-900 hover:text-terracotta-600 hover:bg-ivory-200/50 transition cursor-pointer">
-                        View All 4 Room Categories <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        View Both Villa Packages <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </button>
                 </div>
                 <div id="home-rooms-grid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
@@ -295,15 +300,37 @@
     </div>
 
     <!-- ===================================================================== -->
+    <!-- REVIEWS & GROUP SHARING                                               -->
+    <!-- ===================================================================== -->
+    <section id="page-reviews" class="page-view hidden fade-in py-14 bg-ivory-100 border-y border-ivory-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Guest Stories</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-forest-900 mt-1">4.9★ Google-Rated Villa</h2>
+                <p class="text-sm text-forest-700 mt-2">129+ guest reviews celebrating the heated pool, cleanliness and warm hospitality.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <article class="bg-white rounded-2xl p-6 border border-ivory-200"><div class="text-terracotta-500 text-sm">★★★★★</div><p class="text-sm text-forest-800 leading-relaxed mt-3">“The heated pool was the highlight. We spent every evening in it, and the whole villa felt spotless and thoughtfully maintained.”</p><strong class="block mt-4 text-xs text-forest-900">Ananya &amp; Rohan M. — Pune</strong></article>
+                <article class="bg-white rounded-2xl p-6 border border-ivory-200"><div class="text-terracotta-500 text-sm">★★★★★</div><p class="text-sm text-forest-800 leading-relaxed mt-3">“Beautiful valley views, comfortable bedrooms and such warm hospitality. The caretaker helped with every small request.”</p><strong class="block mt-4 text-xs text-forest-900">Shreya K. — Mumbai</strong></article>
+                <article class="bg-white rounded-2xl p-6 border border-ivory-200"><div class="text-terracotta-500 text-sm">★★★★★</div><p class="text-sm text-forest-800 leading-relaxed mt-3">“A peaceful private villa close to Panchgani sights. The pool, bonfire and outdoor spaces were perfect for our group.”</p><strong class="block mt-4 text-xs text-forest-900">Vikram S. — Nashik</strong></article>
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+                <a href="#" data-share-villa target="_blank" rel="noopener" class="inline-flex items-center justify-center px-5 py-3 min-h-[44px] rounded-xl bg-whatsapp-500 text-white text-sm font-semibold">Share Villa in Family Group</a>
+                <button type="button" data-download-vcard class="inline-flex items-center justify-center px-5 py-3 min-h-[44px] rounded-xl border border-forest-900/20 bg-white text-forest-900 text-sm font-semibold">Save Villa Contact (.vcf)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
     <!-- PAGE 2: ROOMS & TARIFFS                                               -->
     <!-- ===================================================================== -->
     <section id="page-rooms" class="page-view hidden fade-in py-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-10">
-                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Rooms &amp; Tariffs</span>
-                <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Comfortable Stays in Satara</h1>
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Stay &amp; Tariff</span>
+                <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Your Private 3 BHK Villa in Panchgani</h1>
                 <p class="text-sm sm:text-base text-forest-700 mt-3 leading-relaxed">
-                    Indicative starting rates per night are shown below. Applicable taxes (GST), extra guest charges, and seasonal adjustments are confirmed by our staff before sharing your Razorpay advance payment link.
+                    Book the entire villa for up to 8–12 guests. Weekday and weekend / holiday packages are confirmed directly on WhatsApp, including the best available tariff and stay details.
                 </p>
             </div>
 
@@ -311,11 +338,11 @@
 
             <div class="mt-12 bg-ivory-100 border border-ivory-200 rounded-2xl p-6 flex flex-wrap items-center justify-between gap-4">
                 <div class="space-y-1">
-                    <h2 class="text-lg font-bold text-forest-900">Need Group or Family Room Assistance?</h2>
-                    <p class="text-xs sm:text-sm text-forest-700">Call our front desk or message on WhatsApp to check multi-room availability and advance payment details.</p>
+                    <h2 class="text-lg font-bold text-forest-900">Planning a Family or Group Stay?</h2>
+                    <p class="text-xs sm:text-sm text-forest-700">Message the villa team to check full-property availability, package details and heated-pool arrangements.</p>
                 </div>
                 <div class="flex flex-wrap gap-3">
-                    <a href="tel:+919765432109" class="px-4 py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-xl border border-forest-900/20 bg-white text-forest-900 text-xs font-semibold hover:bg-ivory-50">Call +91 97654 32109</a>
+                    <a data-call-villa href="#" class="px-4 py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-xl border border-forest-900/20 bg-white text-forest-900 text-xs font-semibold hover:bg-ivory-50">Call <span data-villa-phone>+91 98765 43210</span></a>
                     <a id="rooms-whatsapp-cta" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 min-h-[44px] inline-flex items-center justify-center rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-semibold">Ask on WhatsApp</a>
                 </div>
             </div>
@@ -330,14 +357,15 @@
             <div class="flex flex-wrap items-end justify-between gap-6 mb-8">
                 <div>
                     <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Photo Gallery</span>
-                    <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Spaces &amp; Satara Surroundings</h1>
-                    <p class="text-sm text-forest-700 mt-2">Click any photograph to view in full screen.</p>
+                    <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Pool, Bedrooms &amp; Outdoor Spaces</h1>
+                    <p class="text-sm text-forest-700 mt-2">Preview gallery — official property photos updated upon launch.</p>
                 </div>
                 <div class="flex flex-wrap gap-2" id="gallery-filters">
                     <button type="button" data-filter="All" onclick="window.filterGallery('All')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-forest-900 text-white cursor-pointer">All</button>
-                    <button type="button" data-filter="Rooms" onclick="window.filterGallery('Rooms')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Rooms</button>
-                    <button type="button" data-filter="Property & Dining" onclick="window.filterGallery('Property & Dining')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Property &amp; Dining</button>
-                    <button type="button" data-filter="Satara & Hills" onclick="window.filterGallery('Satara & Hills')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Satara &amp; Hills</button>
+                    <button type="button" data-filter="Pool" onclick="window.filterGallery('Pool')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Pool</button>
+                    <button type="button" data-filter="Villa" onclick="window.filterGallery('Villa')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Villa</button>
+                    <button type="button" data-filter="Bedrooms" onclick="window.filterGallery('Bedrooms')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Bedrooms</button>
+                    <button type="button" data-filter="Outdoor" onclick="window.filterGallery('Outdoor')" class="gallery-filter-btn px-4 py-2.5 min-h-[44px] rounded-xl text-xs font-semibold bg-white border border-ivory-200 text-forest-800 hover:bg-ivory-100 cursor-pointer">Outdoor</button>
                 </div>
             </div>
 
@@ -346,7 +374,7 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- PAGE 4: AMENITIES & POLICIES (INCLUDING RAZORPAY COMPLIANCE POLICIES)  -->
+    <!-- PAGE 4: AMENITIES & POLICIES -->
     <!-- ===================================================================== -->
     <section id="page-amenities" class="page-view hidden fade-in py-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
@@ -355,50 +383,55 @@
                 <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Amenities &amp; Services</span>
                 <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Thoughtful Essentials</h1>
                 <p class="text-sm sm:text-base text-forest-700 mt-2 max-w-2xl">
-                    Designed for families, couples, and weekend explorers visiting Satara and the surrounding Sahyadri hills.
+                    Designed for families and close-knit groups seeking a private heated-pool villa in the Panchgani hills.
                 </p>
 
                 <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
                     <div class="bg-white p-6 rounded-2xl border border-ivory-200">
                         <i data-lucide="clock" class="w-5 h-5 text-terracotta-600 mb-3"></i>
                         <h3 class="font-bold text-forest-900">Check-In &amp; Check-Out</h3>
-                        <p class="text-sm text-forest-700 mt-1">Standard Check-in: 12:00 PM • Check-out: 11:00 AM. Early check-in or late check-out is subject to room availability and prior desk confirmation.</p>
+                        <p class="text-sm text-forest-700 mt-1">Standard check-in: <span data-check-in>1:00 PM</span> • Check-out: <span data-check-out>11:00 AM</span>. Early or late arrangements are subject to availability.</p>
                     </div>
                     <div class="bg-white p-6 rounded-2xl border border-ivory-200">
                         <i data-lucide="car" class="w-5 h-5 text-terracotta-600 mb-3"></i>
-                        <h3 class="font-bold text-forest-900">Parking &amp; Highway Access</h3>
-                        <p class="text-sm text-forest-700 mt-1">On-site parking space for guests arriving by private car or cab along NH-48 and central Satara routes.</p>
+                        <h3 class="font-bold text-forest-900">EV Charging &amp; Private Parking</h3>
+                        <p class="text-sm text-forest-700 mt-1">Secure on-site parking and EV charging support for an effortless hill drive.</p>
                     </div>
                     <div class="bg-white p-6 rounded-2xl border border-ivory-200">
                         <i data-lucide="coffee" class="w-5 h-5 text-terracotta-600 mb-3"></i>
-                        <h3 class="font-bold text-forest-900">Breakfast &amp; Dining Assistance</h3>
-                        <p class="text-sm text-forest-700 mt-1">Fresh morning breakfast options and local dining guidance for Maharashtrian thalis, misal, and family meals in Satara.</p>
+                        <h3 class="font-bold text-forest-900">Pure-Veg Kitchen Policy</h3>
+                        <p class="text-sm text-forest-700 mt-1">The villa maintains a pure-vegetarian kitchen and food policy for all guests.</p>
                     </div>
                     <div class="bg-white p-6 rounded-2xl border border-ivory-200">
                         <i data-lucide="wifi" class="w-5 h-5 text-terracotta-600 mb-3"></i>
-                        <h3 class="font-bold text-forest-900">High-Speed Wi-Fi &amp; Power Backup</h3>
-                        <p class="text-sm text-forest-700 mt-1">Complimentary Wi-Fi access and dependable power backup support for a comfortable stay.</p>
+                        <h3 class="font-bold text-forest-900">Guest Wi-Fi &amp; Comfort</h3>
+                        <p class="text-sm text-forest-700 mt-1">Reliable guest connectivity and a comfortable, well-maintained private villa stay.</p>
                     </div>
                     <div class="bg-white p-6 rounded-2xl border border-ivory-200">
                         <i data-lucide="sparkles" class="w-5 h-5 text-terracotta-600 mb-3"></i>
-                        <h3 class="font-bold text-forest-900">Daily Housekeeping</h3>
-                        <p class="text-sm text-forest-700 mt-1">Clean linens, fresh towels, and attentive daily room upkeep maintained to high hygiene standards.</p>
+                        <h3 class="font-bold text-forest-900">Heated Private Pool</h3>
+                        <p class="text-sm text-forest-700 mt-1">A temperature-controlled private pool for relaxed morning swims and evening soaks.</p>
                     </div>
                     <div class="bg-white p-6 rounded-2xl border border-ivory-200">
                         <i data-lucide="map" class="w-5 h-5 text-terracotta-600 mb-3"></i>
-                        <h3 class="font-bold text-forest-900">Sightseeing Desk Guidance</h3>
-                        <p class="text-sm text-forest-700 mt-1">Practical local tips for visiting Ajinkyatara Fort, Kaas Plateau (seasonal), Thoseghar Waterfalls, and Sajjangad.</p>
+                        <h3 class="font-bold text-forest-900">Bonfire &amp; Caretaker</h3>
+                        <p class="text-sm text-forest-700 mt-1">Evening bonfire and patio experiences with dedicated caretaker assistance.</p>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <!-- Razorpay Compliance Policies Section -->
+    <!-- Separate Policies Page -->
+    <section id="page-policies" class="page-view hidden fade-in py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Guest & Payment Policies Section -->
             <div id="policies-section" class="scroll-mt-20 bg-white rounded-3xl border border-ivory-200 p-6 sm:p-10 shadow-sm">
                 <div class="mb-6">
                     <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Guest &amp; Payment Policies</span>
                     <h2 class="text-2xl sm:text-3xl font-bold text-forest-900 mt-1">Cancellation, Refund, Privacy &amp; Terms</h2>
                     <p class="text-sm text-forest-700 mt-1">
-                        Advance payments are collected only via official Razorpay payment links shared by our desk after confirming room availability.
+                        Availability and advance payment instructions are confirmed directly by the villa team after reviewing your stay dates.
                     </p>
                 </div>
 
@@ -424,11 +457,11 @@
                 <!-- Tab 2: Refund -->
                 <div id="policy-refund" class="policy-panel hidden space-y-3 text-sm text-forest-800 leading-relaxed">
                     <h3 class="text-lg font-bold text-forest-900">Refund Policy</h3>
-                    <p>Where a refund is applicable under our cancellation terms or due to unavailability after payment, refunds are processed back to the original payment method used on the Razorpay payment link.</p>
+                    <p>Where a refund is applicable under our cancellation terms or due to villa unavailability after payment, approved refunds are processed back to the original payment method.</p>
                     <ul class="list-disc pl-5 space-y-1.5 text-forest-700">
                         <li>Approved refunds are initiated by the property desk and typically reflect in the guest's bank or card account within 5 to 7 working days, depending on bank and payment network processing timelines.</li>
                         <li>Any non-refundable charges, applicable taxes, or gateway/processing terms agreed upon at confirmation will be clearly stated prior to payment.</li>
-                        <li>For refund status queries, contact our desk with your guest name, check-in date, and Razorpay payment reference.</li>
+                        <li>For refund status queries, contact the villa team with your guest name, check-in date, and payment reference.</li>
                     </ul>
                 </div>
 
@@ -438,7 +471,7 @@
                     <p>This static informational website does not use a backend database, user login accounts, or on-site checkout forms to store personal records.</p>
                     <ul class="list-disc pl-5 space-y-1.5 text-forest-700">
                         <li>When you click an enquiry button or submit the WhatsApp enquiry helper, your details are used to compose a message to our WhatsApp number or phone line so staff can assist you.</li>
-                        <li>Payment details (such as UPI, card, or net banking credentials) are entered directly on Razorpay's hosted payment link page—never on this website.</li>
+                        <li>Payment credentials are entered only on the official hosted payment page shared by the villa team—never on this website.</li>
                         <li>Valid government-issued photo ID is requested at check-in in accordance with local hospitality and security regulations in Maharashtra.</li>
                     </ul>
                 </div>
@@ -446,13 +479,39 @@
                 <!-- Tab 4: Terms -->
                 <div id="policy-terms" class="policy-panel hidden space-y-3 text-sm text-forest-800 leading-relaxed">
                     <h3 class="text-lg font-bold text-forest-900">Terms &amp; Conditions</h3>
-                    <p>By enquiring about or staying at our Satara property, guests agree to the following general terms of stay:</p>
+                    <p>By enquiring about or staying at GYPSY Abode, guests agree to the following general terms of stay:</p>
                     <ul class="list-disc pl-5 space-y-1.5 text-forest-700">
                         <li>Room availability and final tariffs are confirmed only after direct communication with our staff; displaying room details on this website does not constitute an automatic instant booking.</li>
-                        <li>A reservation is treated as confirmed only once our desk confirms availability and the requested advance payment is received via the official Razorpay payment link.</li>
+                        <li>A reservation is treated as confirmed only once the villa team confirms availability and the requested advance is received via its official payment method.</li>
                         <li>Guests are expected to maintain peaceful surroundings, follow check-in/check-out timings, and take care of room furnishings and property fixtures during their stay.</li>
                     </ul>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- PANCHGANI GUIDE                                                        -->
+    <!-- ===================================================================== -->
+    <section id="page-guide" class="page-view hidden fade-in py-14 bg-ivory-100 border-y border-ivory-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Around Bhilar</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-forest-900 mt-1">Panchgani Within Reach</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <article class="bg-white rounded-2xl p-5 border border-ivory-200"><strong class="text-terracotta-600">10 min</strong><h3 class="font-bold text-forest-900 mt-2">Table Land</h3><p class="text-xs text-forest-700 mt-1">Panchgani's vast volcanic plateau</p></article>
+                <article class="bg-white rounded-2xl p-5 border border-ivory-200"><strong class="text-terracotta-600">12 min</strong><h3 class="font-bold text-forest-900 mt-2">Mapro Garden</h3><p class="text-xs text-forest-700 mt-1">Strawberries, preserves &amp; café treats</p></article>
+                <article class="bg-white rounded-2xl p-5 border border-ivory-200"><strong class="text-terracotta-600">15 min</strong><h3 class="font-bold text-forest-900 mt-2">Sydney Point</h3><p class="text-xs text-forest-700 mt-1">Sahyadri &amp; Krishna valley views</p></article>
+                <article class="bg-white rounded-2xl p-5 border border-ivory-200"><strong class="text-terracotta-600">5 min</strong><h3 class="font-bold text-forest-900 mt-2">Village of Books</h3><p class="text-xs text-forest-700 mt-1">Bhilar's charming literary lanes</p></article>
+                <article class="bg-white rounded-2xl p-5 border border-ivory-200"><strong class="text-terracotta-600">25 min</strong><h3 class="font-bold text-forest-900 mt-2">Lingmala Waterfall</h3><p class="text-xs text-forest-700 mt-1">A seasonal forest waterfall drive</p></article>
+            </div>
+            <div class="mt-10 max-w-4xl">
+                <details class="bg-white border border-ivory-200 px-5 py-4 mb-2"><summary class="font-bold text-forest-900 cursor-pointer">How does pool heating work?</summary><p class="text-sm text-forest-700 mt-3">The heated pool is temperature-controlled. Heating timing and availability are confirmed while sharing your stay details.</p></details>
+                <details class="bg-white border border-ivory-200 px-5 py-4 mb-2"><summary class="font-bold text-forest-900 cursor-pointer">Is this a pure-vegetarian villa?</summary><p class="text-sm text-forest-700 mt-3">Yes. GYPSY Abode follows a pure-vegetarian kitchen and food policy. Confirm food arrangements before arrival.</p></details>
+                <details class="bg-white border border-ivory-200 px-5 py-4 mb-2"><summary class="font-bold text-forest-900 cursor-pointer">Can I charge my EV?</summary><p class="text-sm text-forest-700 mt-3">EV charging is available. Please notify the team in advance about your vehicle and expected charging duration.</p></details>
+                <details class="bg-white border border-ivory-200 px-5 py-4 mb-2"><summary class="font-bold text-forest-900 cursor-pointer">What are check-in and check-out times?</summary><p class="text-sm text-forest-700 mt-3">Standard check-in is 1:00 PM and check-out is 11:00 AM. Early or late arrangements are subject to availability.</p></details>
+                <details class="bg-white border border-ivory-200 px-5 py-4"><summary class="font-bold text-forest-900 cursor-pointer">Is parking available?</summary><p class="text-sm text-forest-700 mt-3">Yes. Private on-site parking is available for guests.</p></details>
             </div>
         </div>
     </section>
@@ -464,9 +523,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-10">
                 <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Location &amp; Directions</span>
-                <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Finding Us in Satara</h1>
+                <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Finding GYPSY Abode in Bhilar</h1>
                 <p class="text-sm sm:text-base text-forest-700 mt-2">
-                    Near Powai Naka &amp; Ajinkyatara Fort Road, Satara 415001, Maharashtra — well connected for road trips and regional sightseeing.
+                    On the Panchgani–Mahabaleshwar Road in Bhilar, within easy reach of Panchgani and Mahabaleshwar attractions.
                 </p>
             </div>
 
@@ -477,16 +536,16 @@
                         <div>
                             <h2 class="text-lg font-bold text-forest-900">Property Address</h2>
                             <p class="text-sm text-forest-700 mt-1">
-                                Near Powai Naka, Ajinkyatara Fort Road,<br />
-                                Satara, Maharashtra 415001, India
+                                Bhilar, Panchgani–Mahabaleshwar Road,<br />
+                                Panchgani, Maharashtra, India
                             </p>
                         </div>
                         <div class="flex flex-wrap gap-3 pt-1">
-                            <a href="https://www.google.com/maps/search/?api=1&query=Powai+Naka+Satara+Maharashtra+415001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Bhilar+Panchgani+Maharashtra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-forest-900 hover:bg-forest-800 text-white text-xs font-semibold transition">
                                 <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta-500"></i>
                                 Open in Google Maps
                             </a>
-                            <a href="https://www.google.com/maps/search/?api=1&query=Satara+Maharashtra+Hotels" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl border border-forest-900/20 text-forest-900 hover:bg-ivory-100 text-xs font-semibold transition">
+                            <a href="https://www.google.com/maps/search/?api=1&query=GYPSY+Abode+Bhilar+Panchgani" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl border border-forest-900/20 text-forest-900 hover:bg-ivory-100 text-xs font-semibold transition">
                                 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                                 Google Business Profile
                             </a>
@@ -497,32 +556,32 @@
                         <h2 class="text-lg font-bold text-forest-900 mb-4">Key Landmarks &amp; Approximate Distances</h2>
                         <div class="divide-y divide-ivory-200 text-sm">
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">Powai Naka &amp; Central Satara</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~1.2 km</span>
+                                <span class="text-forest-800 font-medium">Bhilar Village of Books</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~5 min</span>
                             </div>
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">Ajinkyatara Fort</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~3.5 km</span>
+                                <span class="text-forest-800 font-medium">Table Land</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~10 min</span>
                             </div>
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">NH-48 Highway Access</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~4.0 km</span>
+                                <span class="text-forest-800 font-medium">Mapro Garden</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~12 min</span>
                             </div>
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">Satara Railway Station</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~7.5 km</span>
+                                <span class="text-forest-800 font-medium">Sydney Point</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~15 min</span>
                             </div>
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">Sajjangad Fort</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~18 km</span>
+                                <span class="text-forest-800 font-medium">Lingmala Waterfall</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~25 min</span>
                             </div>
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">Thoseghar Waterfalls</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~24 km</span>
+                                <span class="text-forest-800 font-medium">Mahabaleshwar Market</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~30 min</span>
                             </div>
                             <div class="py-2.5 flex justify-between items-baseline gap-4">
-                                <span class="text-forest-800 font-medium">Kaas Plateau (Seasonal)</span>
-                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~26 km</span>
+                                <span class="text-forest-800 font-medium">Venna Lake</span>
+                                <span class="text-forest-600 shrink-0 whitespace-nowrap">~35 min</span>
                             </div>
                         </div>
                     </div>
@@ -533,12 +592,12 @@
                     <div class="relative rounded-xl overflow-hidden bg-ivory-100 aspect-[4/3]">
                         <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-xs text-forest-600 gap-2">
                             <i data-lucide="map-pin" class="w-6 h-6 text-terracotta-500"></i>
-                            <span>Interactive Satara Map (Powai Naka &amp; Ajinkyatara Road)</span>
-                            <a href="https://www.google.com/maps/search/?api=1&query=Powai+Naka+Satara+Maharashtra+415001" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-3.5 py-2 min-h-[40px] rounded-lg border border-forest-900/20 bg-white font-semibold text-forest-800 hover:bg-ivory-50">View directly in Google Maps</a>
+                            <span>Interactive map centered on Bhilar, Panchgani</span>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Bhilar+Panchgani+Maharashtra" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-3.5 py-2 min-h-[40px] rounded-lg border border-forest-900/20 bg-white font-semibold text-forest-800 hover:bg-ivory-50">View directly in Google Maps</a>
                         </div>
                         <iframe
-                            title="Satara Location Map"
-                            data-src="https://www.openstreetmap.org/export/embed.html?bbox=73.9650%2C17.6550%2C74.0350%2C17.7150&amp;layer=mapnik"
+                            title="GYPSY Abode Location Map"
+                            data-src="https://www.google.com/maps?q=Bhilar%2C%20Panchgani%2C%20Maharashtra&amp;output=embed"
                             src="about:blank"
                             class="relative z-10 w-full h-full border-0 opacity-0 pointer-events-none transition-opacity duration-300"
                             loading="lazy"
@@ -559,7 +618,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-10">
                 <span class="text-xs font-bold uppercase tracking-widest text-terracotta-600">Contact &amp; Enquiry</span>
-                <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Speak With Our Satara Desk</h1>
+                <h1 class="text-3xl sm:text-5xl font-bold text-forest-900 mt-1">Speak With GYPSY Abode</h1>
                 <p class="text-sm sm:text-base text-forest-700 mt-2">
                     Fill out the enquiry form below to open WhatsApp with your stay details pre-filled, or reach us directly by phone.
                 </p>
@@ -571,23 +630,23 @@
                     <div class="bg-white rounded-2xl p-6 border border-ivory-200 space-y-4">
                         <h2 class="text-lg font-bold text-forest-900">Direct Front Desk Channels</h2>
 
-                        <a href="tel:+919765432109" class="flex items-start gap-3.5 p-3.5 rounded-xl bg-ivory-50 hover:bg-ivory-100 border border-ivory-200 transition">
+                        <a data-call-villa href="#" class="flex items-start gap-3.5 p-3.5 rounded-xl bg-ivory-50 hover:bg-ivory-100 border border-ivory-200 transition">
                             <div class="w-10 h-10 rounded-xl bg-forest-900 text-white flex items-center justify-center shrink-0">
                                 <i data-lucide="phone-call" class="w-4 h-4 text-terracotta-500"></i>
                             </div>
                             <div>
                                 <span class="text-xs font-semibold text-forest-600 block">Mobile / WhatsApp Desk</span>
-                                <span class="text-sm font-bold text-forest-900">+91 97654 32109</span>
+                                <span class="text-sm font-bold text-forest-900" data-villa-phone>+91 98765 43210</span>
                             </div>
                         </a>
 
-                        <a href="tel:+912162234890" class="flex items-start gap-3.5 p-3.5 rounded-xl bg-ivory-50 hover:bg-ivory-100 border border-ivory-200 transition">
+                        <a href="mailto:bookings@gypsyabode.in" class="flex items-start gap-3.5 p-3.5 rounded-xl bg-ivory-50 hover:bg-ivory-100 border border-ivory-200 transition">
                             <div class="w-10 h-10 rounded-xl bg-forest-900 text-white flex items-center justify-center shrink-0">
                                 <i data-lucide="phone" class="w-4 h-4 text-terracotta-500"></i>
                             </div>
                             <div>
-                                <span class="text-xs font-semibold text-forest-600 block">Satara Landline</span>
-                                <span class="text-sm font-bold text-forest-900">+91 2162 234 890</span>
+                                <span class="text-xs font-semibold text-forest-600 block">Booking Email</span>
+                                <span class="text-sm font-bold text-forest-900" data-villa-email>bookings@gypsyabode.in</span>
                             </div>
                         </a>
 
@@ -602,7 +661,7 @@
                         </a>
 
                         <div class="pt-2 text-xs text-forest-700 leading-relaxed border-t border-ivory-200">
-                            <strong class="text-forest-900">Advance Payments:</strong> After our staff confirm room availability, we share an official Razorpay payment link for your advance. Please only pay via links sent from our verified Satara desk number.
+                            <strong class="text-forest-900">Booking Confirmation:</strong> Availability and advance payment instructions are shared directly by the villa team after confirming your stay dates.
                         </div>
                     </div>
                 </div>
@@ -644,10 +703,8 @@
                         <div>
                             <label for="contact-room" class="block text-xs font-semibold text-forest-800 mb-1.5">Preferred Room Category</label>
                             <select id="contact-room" class="w-full px-4 py-2.5 rounded-xl bg-ivory-50 border border-ivory-300 text-sm focus:outline-none focus:border-forest-800">
-                                <option value="Sahyadri Deluxe Room">Sahyadri Deluxe Room</option>
-                                <option value="Fort View Heritage Room">Fort View Heritage Room</option>
-                                <option value="Courtyard Family Suite">Courtyard Family Suite</option>
-                                <option value="Plateau Executive Twin">Plateau Executive Twin</option>
+                                <option value="Entire 3 BHK Private Villa — Weekday">Entire 3 BHK — Weekday</option>
+                                <option value="Entire 3 BHK Private Villa — Weekend / Holiday">Entire 3 BHK — Weekend / Holiday</option>
                             </select>
                         </div>
 
@@ -677,7 +734,7 @@
     </main>
 
     <!-- ===================================================================== -->
-    <!-- FOOTER WITH QUICK LINKS & RAZORPAY COMPLIANCE POLICIES                -->
+    <!-- FOOTER WITH QUICK LINKS & POLICIES                                    -->
     <!-- ===================================================================== -->
     <footer class="bg-forest-950 text-ivory-200 pt-14 pb-8 border-t border-forest-900 mt-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -687,22 +744,24 @@
                         <div class="w-9 h-9 rounded-xl bg-forest-900 border border-forest-800 flex items-center justify-center">
                             <i data-lucide="compass" class="w-4 h-4 text-terracotta-500"></i>
                         </div>
-                        <span data-hotel-name class="font-display text-lg font-bold text-white">Satara Stay</span>
+                        <span data-hotel-name class="font-display text-lg font-bold text-white">GYPSY Abode Pool Villa</span>
                     </div>
                     <p class="text-xs text-ivory-200/80 leading-relaxed">
-                        Static information &amp; direct enquiry website for a stay in Satara, Maharashtra. Reservations are confirmed by staff with advance payments collected via Razorpay payment links.
+                        Luxury 3 BHK heated-pool villa in Bhilar, Panchgani. Availability and stay details are confirmed directly by the villa team.
                     </p>
                 </div>
 
                 <div>
                     <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Pages</h3>
                     <ul class="space-y-2 text-xs">
-                        <li><button type="button" onclick="window.navigateTo('home')" class="hover:text-white cursor-pointer">Home</button></li>
-                        <li><button type="button" onclick="window.navigateTo('rooms')" class="hover:text-white cursor-pointer">Rooms &amp; Tariffs</button></li>
+                        <li><a href="#the-villa" class="hover:text-white">The Villa</a></li>
+                        <li><button type="button" onclick="window.navigateTo('rooms')" class="hover:text-white cursor-pointer">Stay &amp; Tariff</button></li>
                         <li><button type="button" onclick="window.navigateTo('gallery')" class="hover:text-white cursor-pointer">Photo Gallery</button></li>
-                        <li><button type="button" onclick="window.navigateTo('amenities')" class="hover:text-white cursor-pointer">Amenities &amp; Policies</button></li>
+                        <li><button type="button" onclick="window.navigateTo('reviews')" class="hover:text-white cursor-pointer">Reviews</button></li>
+                        <li><button type="button" onclick="window.navigateTo('guide')" class="hover:text-white cursor-pointer">Panchgani Guide</button></li>
+                        <li><button type="button" onclick="window.navigateTo('amenities')" class="hover:text-white cursor-pointer">Amenities</button></li>
+                        <li><button type="button" onclick="window.navigateTo('policies')" class="hover:text-white cursor-pointer">Policies</button></li>
                         <li><button type="button" onclick="window.navigateTo('location')" class="hover:text-white cursor-pointer">Location</button></li>
-                        <li><button type="button" onclick="window.navigateTo('contact')" class="hover:text-white cursor-pointer">Contact</button></li>
                     </ul>
                 </div>
 
@@ -717,16 +776,16 @@
                 </div>
 
                 <div class="space-y-2.5 text-xs">
-                    <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Satara Desk</h3>
-                    <p class="text-ivory-200/80">Near Powai Naka, Ajinkyatara Fort Road, Satara 415001, Maharashtra</p>
-                    <p><a href="tel:+919765432109" class="hover:text-white">WhatsApp / Mobile: +91 97654 32109</a></p>
-                    <p><a href="tel:+912162234890" class="hover:text-white">Landline: +91 2162 234 890</a></p>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">GYPSY Abode</h3>
+                    <p class="text-ivory-200/80">Bhilar, Panchgani–Mahabaleshwar Road, Panchgani, Maharashtra</p>
+                    <p><a data-call-villa href="#" class="hover:text-white">Mobile / WhatsApp: <span data-villa-phone>+91 98765 43210</span></a></p>
+                    <p><a href="mailto:bookings@gypsyabode.in" class="hover:text-white" data-villa-email>bookings@gypsyabode.in</a></p>
                 </div>
             </div>
 
             <div class="pt-6 flex flex-wrap items-center justify-between gap-4 text-[11px] text-ivory-200/80">
-                <p>© <span id="current-year">2026</span> Satara Stay • Static Informational Website (No Database, Server, or On-Site Checkout)</p>
-                <p>Advance payments processed via Razorpay payment links after staff confirmation</p>
+                <p>© <span id="current-year">2026</span> GYPSY Abode Pool Villa • Direct Villa Enquiries</p>
+                <p>Private 3 BHK heated-pool villa in Bhilar, Panchgani</p>
             </div>
         </div>
     </footer>
@@ -744,7 +803,7 @@
                 </button>
             </div>
             <div class="bg-black flex items-center justify-center max-h-[75vh] overflow-hidden">
-                <img id="lightbox-image" src="./images/hero.svg" alt="Hotel preview" class="max-h-[75vh] w-auto object-contain" />
+                <img id="lightbox-image" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=80" alt="GYPSY Abode pool villa preview" class="max-h-[75vh] w-auto object-contain" />
             </div>
         </div>
     </div>

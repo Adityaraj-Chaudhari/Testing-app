@@ -1,66 +1,57 @@
-const HOTEL_CONFIG = {
-    hotelName: 'Satara Stay',
-    whatsappPhone: '919765432109',
-    displayPhone: '+91 97654 32109',
-    landline: '+91 2162 234 890',
-    landlineTel: '+912162234890',
-    email: 'stay@example.com',
-    address: 'Near Powai Naka, Ajinkyatara Fort Road, Satara, Maharashtra 415001, India',
-    googleMapsEmbedUrl: 'https://www.openstreetmap.org/export/embed.html?bbox=73.9650%2C17.6550%2C74.0350%2C17.7150&layer=mapnik',
+const VILLA_CONFIG = {
+    name: 'GYPSY Abode Pool Villa',
+    tagline: 'Luxury 3 BHK Heated Pool Villa in Bhilar, Panchgani',
+    location: 'Bhilar, Panchgani–Mahabaleshwar Road, Maharashtra',
+    whatsappNumber: '919876543210',
+    displayPhone: '+91 98765 43210',
+    email: 'bookings@gypsyabode.in',
+    rating: '4.9',
+    reviewCount: '129',
+    checkIn: '1:00 PM',
+    checkOut: '11:00 AM',
+    wifiName: 'GYPSY_Abode_Guest',
+    wifiPassword: 'Panchgani@2026',
+    googleMapsEmbedUrl: 'https://www.google.com/maps?q=Bhilar%2C%20Panchgani%2C%20Maharashtra&output=embed',
     rooms: [
         {
-            id: 'sahyadri-deluxe',
-            name: 'Sahyadri Deluxe Room',
-            startingRate: '₹3,200',
-            occupancy: 'Up to 2 Guests',
-            bed: 'Queen Bed',
-            image: './images/room-deluxe.svg',
-            summary: 'Air-conditioned room with warm wood accents, seating corner, free Wi-Fi, and morning breakfast option.',
-            perks: ['AC & Wi-Fi', 'Queen Bed', 'Up to 2 Guests', 'Parking Access'],
+            id: 'weekday-villa',
+            name: 'Entire 3 BHK Private Villa — Weekday',
+            startingRate: 'Tariff on WhatsApp',
+            occupancy: 'Up to 8–12 Guests',
+            bed: '3 Spacious Pure-Veg Bedrooms',
+            image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80',
+            summary: 'A private villa stay for relaxed weekday escapes, with the heated pool and complete property at your exclusive use.',
+            perks: ['Heated Private Pool', '3 BHK', 'EV Charging', 'Private Parking'],
         },
         {
-            id: 'fort-view-heritage',
-            name: 'Fort View Heritage Room',
-            startingRate: '₹3,900',
-            occupancy: 'Up to 2 Guests',
-            bed: 'King Bed',
-            image: './images/room-heritage.svg',
-            summary: 'Elevated corner room overlooking the Satara hillside with king bedding, work desk, and tea/coffee setup.',
-            perks: ['Hillside Outlook', 'King Bed', 'AC & Wi-Fi', 'Desk & Lounge Chair'],
-        },
-        {
-            id: 'courtyard-family-suite',
-            name: 'Courtyard Family Suite',
-            startingRate: '₹5,400',
-            occupancy: 'Up to 4 Guests',
-            bed: 'King Bed + Twin / Sofa',
-            image: './images/room-family.svg',
-            summary: 'Spacious family layout ideal for road trips to Kaas Plateau, Thoseghar, and Sajjangad with extra seating space.',
-            perks: ['Up to 4 Guests', 'Family Layout', 'AC & Wi-Fi', 'Priority Parking'],
-        },
-        {
-            id: 'plateau-executive-twin',
-            name: 'Plateau Executive Twin',
-            startingRate: '₹3,600',
-            occupancy: 'Up to 2 Guests',
-            bed: 'Two Twin Beds',
-            image: './images/room-twin.svg',
-            summary: 'Clean twin-bed room suited for colleagues, friends, or visiting relatives travelling together in Satara.',
-            perks: ['Two Twin Beds', 'Up to 2 Guests', 'AC & Wi-Fi', 'Daily Housekeeping'],
+            id: 'weekend-villa',
+            name: 'Entire 3 BHK Private Villa — Weekend / Holiday',
+            startingRate: 'Tariff on WhatsApp',
+            occupancy: 'Up to 8–12 Guests',
+            bed: '3 Spacious Pure-Veg Bedrooms',
+            image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80',
+            summary: 'A private celebration and family stay for peak weekends and holidays, subject to confirmed availability.',
+            perks: ['Weekend Package', 'Bonfire & Patio', 'Dedicated Caretaker', 'Valley Views'],
         },
     ],
 };
 
+const HOTEL_CONFIG = {
+    ...VILLA_CONFIG,
+    hotelName: VILLA_CONFIG.name,
+    whatsappPhone: VILLA_CONFIG.whatsappNumber,
+};
+
 const GALLERY_PHOTOS = [
-    { title: 'Sahyadri Deluxe Interior', category: 'Rooms', url: './images/room-deluxe.svg' },
-    { title: 'Fort View Heritage Room', category: 'Rooms', url: './images/room-heritage.svg' },
-    { title: 'Courtyard Family Suite', category: 'Rooms', url: './images/room-family.svg' },
-    { title: 'Evening Courtyard & Arrival', category: 'Property & Dining', url: './images/property.svg' },
-    { title: 'Breakfast & Dining Corner', category: 'Property & Dining', url: './images/dining.svg' },
-    { title: 'Sahyadri Hills & Green Valleys', category: 'Satara & Hills', url: './images/hills.svg' },
+    { title: 'Private Heated Pool', category: 'Pool', url: 'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1400&q=82' },
+    { title: 'Luxury Living Room', category: 'Villa', url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=82' },
+    { title: 'Private Villa Exterior', category: 'Villa', url: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1400&q=82' },
+    { title: 'Premium Bedroom', category: 'Bedrooms', url: 'https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1400&q=82' },
+    { title: 'Garden Patio', category: 'Outdoor', url: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80' },
+    { title: 'Bonfire Evening', category: 'Outdoor', url: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=82' },
 ];
 
-const VALID_PAGES = ['home', 'rooms', 'gallery', 'amenities', 'location', 'contact'];
+const VALID_PAGES = ['home', 'rooms', 'gallery', 'reviews', 'amenities', 'policies', 'guide', 'location', 'contact'];
 const VALID_POLICY_TABS = ['cancellation', 'refund', 'privacy', 'terms'];
 let lastFocusedElement = null;
 let copyStatusTimer = null;
@@ -267,14 +258,25 @@ window.switchPolicyTab = function switchPolicyTab(tabName) {
 };
 
 window.openPolicyDirectly = function openPolicyDirectly(tabName) {
-    window.navigateTo('amenities', { scrollToTop: false });
-    window.switchPolicyTab(tabName);
-    const policiesSection = document.getElementById('policies-section');
-    if (policiesSection) {
-        requestAnimationFrame(() => {
-            policiesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        });
+    document.querySelectorAll('.page-view').forEach(section => {
+        section.classList.add('hidden');
+        section.classList.remove('block');
+    });
+    const policiesPage = document.getElementById('page-policies');
+    if (policiesPage) {
+        policiesPage.classList.remove('hidden');
+        policiesPage.classList.add('block');
     }
+    window.switchPolicyTab(tabName);
+    document.body.style.overflow = 'visible';
+    document.documentElement.style.overflow = 'visible';
+    document.documentElement.style.scrollBehavior = 'auto';
+    setTimeout(() => {
+        const policies = document.getElementById('policies-section');
+        if (!policies) return;
+        const target = window.scrollY + policies.getBoundingClientRect().top - 76;
+        window.scrollTo(0, Math.max(0, target));
+    }, 120);
 };
 
 function renderGallery(selectedCategory = 'All') {
@@ -330,20 +332,61 @@ window.closeLightbox = function closeLightbox() {
 };
 
 function setupHotelConfig() {
-    document.querySelectorAll('[data-hotel-name]').forEach(el => el.textContent = HOTEL_CONFIG.hotelName);
+    document.querySelectorAll('[data-hotel-name]').forEach(el => el.textContent = VILLA_CONFIG.name);
+    document.querySelectorAll('[data-villa-location]').forEach(el => el.textContent = VILLA_CONFIG.location);
+    document.querySelectorAll('[data-villa-phone]').forEach(el => el.textContent = VILLA_CONFIG.displayPhone);
+    document.querySelectorAll('[data-villa-email]').forEach(el => el.textContent = VILLA_CONFIG.email);
+    document.querySelectorAll('[data-check-in]').forEach(el => el.textContent = VILLA_CONFIG.checkIn);
+    document.querySelectorAll('[data-check-out]').forEach(el => el.textContent = VILLA_CONFIG.checkOut);
+    document.querySelectorAll('[data-wifi-name]').forEach(el => el.textContent = VILLA_CONFIG.wifiName);
+    document.querySelectorAll('[data-wifi-password]').forEach(el => el.textContent = VILLA_CONFIG.wifiPassword);
 
-    document.querySelectorAll('a[href^="tel:+919765432109"]').forEach(el => {
-        el.href = `tel:${HOTEL_CONFIG.displayPhone.replace(/[^0-9+]/g, '')}`;
-        el.innerHTML = el.innerHTML.replace('+91 97654 32109', escapeHtml(HOTEL_CONFIG.displayPhone));
+    document.querySelectorAll('[data-call-villa]').forEach(el => {
+        el.href = `tel:+${VILLA_CONFIG.whatsappNumber}`;
     });
 
-    document.querySelectorAll('a[href^="tel:+912162234890"]').forEach(el => {
-        el.href = `tel:${HOTEL_CONFIG.landlineTel}`;
-        el.innerHTML = el.innerHTML.replace('+91 2162 234 890', escapeHtml(HOTEL_CONFIG.landline));
+    const map = document.querySelector('[title="GYPSY Abode Location Map"]') || document.querySelector('[title="Satara Location Map"]');
+    if (map) map.setAttribute('data-src', VILLA_CONFIG.googleMapsEmbedUrl);
+}
+
+function setupVillaSharingTools() {
+    const defaultUrl = buildWhatsAppUrl(composeEnquiryMessage({}));
+    document.querySelectorAll('[data-whatsapp]').forEach(link => {
+        link.href = defaultUrl;
     });
 
-    const map = document.querySelector('[title="Satara Location Map"]');
-    if (map) map.setAttribute('data-src', HOTEL_CONFIG.googleMapsEmbedUrl);
+    const share = document.querySelector('[data-share-villa]');
+    if (share) {
+        const siteUrl = `${window.location.origin}${window.location.pathname}`;
+        const text = `Stay at ${VILLA_CONFIG.name} in Bhilar, Panchgani. ${VILLA_CONFIG.tagline}. View details: ${siteUrl}`;
+        share.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
+    }
+
+    const vcardButton = document.querySelector('[data-download-vcard]');
+    vcardButton?.addEventListener('click', event => {
+        event.preventDefault();
+        const siteUrl = `${window.location.origin}${window.location.pathname}`;
+        const vcard = ['BEGIN:VCARD','VERSION:3.0',`FN:${VILLA_CONFIG.name}`,`ORG:${VILLA_CONFIG.name}`,`TEL;TYPE=CELL:+91${VILLA_CONFIG.whatsappNumber.slice(2)}`,`EMAIL:${VILLA_CONFIG.email}`,`ADR;TYPE=WORK:;;${VILLA_CONFIG.location};;;`,`URL:${siteUrl}`,'NOTE:Private 3 BHK heated-pool villa in Bhilar, Panchgani.','END:VCARD'].join('\r\n');
+        const url = URL.createObjectURL(new Blob([vcard], { type: 'text/vcard;charset=utf-8' }));
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'GYPSY-Abode-Pool-Villa.vcf';
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+    });
+
+    const wifiButton = document.querySelector('[data-copy-wifi]');
+    wifiButton?.addEventListener('click', async () => {
+        const copied = await copyToClipboard(VILLA_CONFIG.wifiPassword);
+        wifiButton.textContent = copied ? 'Copied!' : `Password: ${VILLA_CONFIG.wifiPassword}`;
+        wifiButton.classList.toggle('is-copied', copied);
+        setTimeout(() => {
+            wifiButton.textContent = 'Copy Wi-Fi Password';
+            wifiButton.classList.remove('is-copied');
+        }, 2200);
+    });
 }
 
 function showFormError(errorEl, message, focusEl) {
@@ -609,12 +652,55 @@ function setupGlobalListeners() {
     });
 }
 
+function scrollToSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (!section) return;
+    document.body.style.overflow = '';
+    document.documentElement.style.overflow = '';
+    requestAnimationFrame(() => {
+        const top = window.scrollY + section.getBoundingClientRect().top - 76;
+        document.documentElement.style.scrollBehavior = 'auto';
+        document.body.style.overflow = 'visible';
+        document.documentElement.style.overflow = 'visible';
+        window.scrollTo(0, Math.max(0, top));
+    });
+}
+
+window.scrollToSection = scrollToSection;
+
+function setupSectionLinks() {
+    document.querySelectorAll('a[href="#the-villa"], a[href="#reviews"], a[href="#panchgani-guide"], a[href="#policies-section"]').forEach(link => {
+        link.addEventListener('click', event => {
+            event.preventDefault();
+            const sectionId = link.getAttribute('href').slice(1);
+            if (sectionId === 'policies-section') {
+                window.openPolicyDirectly('cancellation');
+            } else {
+                window.navigateTo('home', { scrollToTop: false, updateHash: false });
+                scrollToSection(sectionId);
+            }
+            window.toggleMobileMenu(false);
+        });
+    });
+}
+
 function applyRouteFromHash() {
     const rawHash = (window.location.hash || '').replace(/^#/, '').toLowerCase();
     if (rawHash.startsWith('policy-')) {
         const tab = rawHash.replace('policy-', '');
-        window.navigateTo('amenities', { scrollToTop: false, updateHash: false });
+        window.navigateTo('policies', { scrollToTop: false, updateHash: false });
         window.switchPolicyTab(tab);
+        scrollToSection('policies-section');
+        return;
+    }
+    if (rawHash === 'policies-section') {
+        window.navigateTo('policies', { scrollToTop: false, updateHash: false });
+        scrollToSection('policies-section');
+        return;
+    }
+    if (['the-villa', 'reviews', 'panchgani-guide'].includes(rawHash)) {
+        window.navigateTo('home', { scrollToTop: false, updateHash: false });
+        scrollToSection(rawHash);
         return;
     }
     if (VALID_PAGES.includes(rawHash)) {
@@ -629,11 +715,16 @@ document.addEventListener('DOMContentLoaded', () => {
         const yearEl = document.getElementById('current-year');
         if (yearEl) yearEl.textContent = String(new Date().getFullYear());
         setupHotelConfig();
+        setupVillaSharingTools();
+        document.getElementById('dismiss-announcement')?.addEventListener('click', () => {
+            document.getElementById('announcement-strip')?.remove();
+        });
         renderRooms();
         renderGallery('All');
         window.switchPolicyTab('cancellation');
         setupWhatsAppActions();
         setupGlobalListeners();
+        setupSectionLinks();
         applyRouteFromHash();
         if (window.lucide) window.lucide.createIcons();
     } catch (error) {
