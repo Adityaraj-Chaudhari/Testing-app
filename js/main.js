@@ -1,37 +1,20 @@
 const VILLA_CONFIG = {
-    name: 'GYPSY Abode Pool Villa',
-    tagline: 'Luxury 3 BHK Heated Pool Villa in Bhilar, Panchgani',
-    location: 'Bhilar, Panchgani–Mahabaleshwar Road, Maharashtra',
-    whatsappNumber: '919876543210',
-    displayPhone: '+91 98765 43210',
-    email: 'bookings@gypsyabode.in',
-    rating: '4.9',
-    reviewCount: '129',
-    checkIn: '1:00 PM',
-    checkOut: '11:00 AM',
-    wifiName: 'GYPSY_Abode_Guest',
-    wifiPassword: 'Panchgani@2026',
-    googleMapsEmbedUrl: 'https://www.google.com/maps?q=Bhilar%2C%20Panchgani%2C%20Maharashtra&output=embed',
+    name: 'Kalani Farms',
+    tagline: '5 BHK Luxury Villa in Panchgani',
+    location: 'Kalani Farms, Panchgani, Maharashtra',
+    whatsappNumber: '919325777777',
+    displayPhone: '+91 93257 77777',
+    googleMapsEmbedUrl: 'https://www.google.com/maps?q=Kalani%20Farms%2C%20Panchgani%2C%20Maharashtra&output=embed',
     rooms: [
         {
-            id: 'weekday-villa',
-            name: 'Entire 3 BHK Private Villa — Weekday',
-            startingRate: 'Tariff on WhatsApp',
-            occupancy: 'Up to 8–12 Guests',
-            bed: '3 Spacious Pure-Veg Bedrooms',
-            image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80',
-            summary: 'A private villa stay for relaxed weekday escapes, with the heated pool and complete property at your exclusive use.',
-            perks: ['Heated Private Pool', '3 BHK', 'EV Charging', 'Private Parking'],
-        },
-        {
-            id: 'weekend-villa',
-            name: 'Entire 3 BHK Private Villa — Weekend / Holiday',
-            startingRate: 'Tariff on WhatsApp',
-            occupancy: 'Up to 8–12 Guests',
-            bed: '3 Spacious Pure-Veg Bedrooms',
-            image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80',
-            summary: 'A private celebration and family stay for peak weekends and holidays, subject to confirmed availability.',
-            perks: ['Weekend Package', 'Bonfire & Patio', 'Dedicated Caretaker', 'Valley Views'],
+            id: 'kalani-villa',
+            name: 'Entire 5 BHK Luxury Villa',
+            startingRate: '₹50,000',
+            occupancy: 'Up to 15 Guests',
+            bed: '5 Bedrooms',
+            image: './images/Kalani_Farms_32_page31.jpg',
+            summary: 'A spacious villa with two living rooms, an infinity pool, and a dedicated gaming room with PS5.',
+            perks: ['Infinity Pool', '5 BHK', 'PS5 Gaming Room', 'Up to 15 Guests'],
         },
     ],
 };
@@ -43,12 +26,9 @@ const HOTEL_CONFIG = {
 };
 
 const GALLERY_PHOTOS = [
-    { title: 'Private Heated Pool', category: 'Pool', url: 'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1400&q=82' },
-    { title: 'Luxury Living Room', category: 'Villa', url: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=82' },
-    { title: 'Private Villa Exterior', category: 'Villa', url: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1400&q=82' },
-    { title: 'Premium Bedroom', category: 'Bedrooms', url: 'https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1400&q=82' },
-    { title: 'Garden Patio', category: 'Outdoor', url: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80' },
-    { title: 'Bonfire Evening', category: 'Outdoor', url: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=82' },
+    { title: 'Pool', category: 'Pool', url: './images/Kalani_Farms_02_page02.jpg' },
+    { title: 'Villa Bedroom', category: 'Bedrooms', url: './images/Kalani_Farms_32_page31.jpg' },
+    { title: 'Outdoor Views', category: 'Outdoor', url: './images/Kalani_Farms_24_page23.jpg' },
 ];
 
 const VALID_PAGES = ['home', 'rooms', 'gallery', 'reviews', 'amenities', 'policies', 'guide', 'location', 'contact'];
@@ -90,7 +70,7 @@ function composeEnquiryMessage({ name = '', phone = '', checkIn = '', checkOut =
         `Room: ${cleanText(room) || 'Any Available Room'}`,
         `Guests: ${cleanText(guests) || '2'}`,
         cleanMultiline(notes) ? `Notes: ${cleanMultiline(notes)}` : null,
-        'Please confirm availability and share the advance payment link once confirmed.',
+        'Please confirm availability and share the booking details.',
     ].filter(Boolean).join('\n');
 }
 
@@ -211,7 +191,7 @@ function renderRooms() {
             const bed = escapeHtml(room.bed);
             const summary = escapeHtml(room.summary);
             const img = escapeHtml(room.image);
-            return `<div class="bg-white rounded-2xl overflow-hidden border border-ivory-200 shadow-sm flex flex-col justify-between"><div><div class="aspect-[4/3] overflow-hidden bg-ivory-200"><img src="${img}" alt="${name}" class="w-full h-full object-cover hover:scale-105 transition duration-500" decoding="async"></div><div class="p-5"><div class="flex items-baseline justify-between gap-2"><h3 class="font-bold text-base text-forest-900">${name}</h3><span class="text-sm font-bold text-terracotta-600 shrink-0">${rate}<span class="text-[11px] font-normal text-forest-600">/night*</span></span></div><p class="text-xs text-forest-600 mt-1">${occ} • ${bed}</p><p class="text-xs text-forest-700 mt-2.5 leading-relaxed">${summary}</p></div></div><div class="px-5 pb-5"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 min-h-[44px] rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition"><i data-lucide="message-circle" class="w-3.5 h-3.5"></i>Enquire on WhatsApp</a></div></div>`;
+            return `<div class="bg-white rounded-2xl overflow-hidden border border-ivory-200 shadow-sm flex flex-col justify-between"><div><div class="aspect-[4/3] overflow-hidden bg-ivory-200"><img src="${img}" alt="${name}" class="w-full h-full object-cover hover:scale-105 transition duration-500" decoding="async"></div><div class="p-5"><div class="flex items-baseline justify-between gap-2"><h3 class="font-bold text-base text-forest-900">${name}</h3><span class="text-sm font-bold text-terracotta-600 shrink-0">${rate}<span class="text-[11px] font-normal text-forest-600">/night</span></span></div><p class="text-xs text-forest-600 mt-1">${occ} • ${bed}</p><p class="text-xs text-forest-700 mt-2.5 leading-relaxed">${summary}</p></div></div><div class="px-5 pb-5"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 min-h-[44px] rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition"><i data-lucide="message-circle" class="w-3.5 h-3.5"></i>Enquire on WhatsApp</a></div></div>`;
         }).join('');
     }
 
@@ -225,7 +205,7 @@ function renderRooms() {
             const summary = escapeHtml(room.summary);
             const img = escapeHtml(room.image);
             const perks = room.perks.map(perk => `<span class="px-2.5 py-1 rounded-lg bg-ivory-100 text-forest-800 text-xs font-medium">${escapeHtml(perk)}</span>`).join('');
-            return `<div class="bg-white rounded-2xl overflow-hidden border border-ivory-200 shadow-sm flex flex-col"><div class="aspect-[16/10] overflow-hidden bg-ivory-200"><img src="${img}" alt="${name}" class="w-full h-full object-cover" decoding="async"></div><div class="p-6 flex-1 flex flex-col justify-between space-y-5"><div><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="text-xl font-bold text-forest-900">${name}</h2><div class="text-right"><span class="text-lg font-bold text-terracotta-600">${rate}</span><span class="text-xs text-forest-600"> starting / night (taxes extra)</span></div></div><p class="text-xs text-forest-600 mt-1">${occ} • ${bed}</p><p class="text-sm text-forest-700 mt-3 leading-relaxed">${summary}</p><div class="flex flex-wrap gap-2 mt-4">${perks}</div></div><div class="flex flex-wrap items-center gap-3 pt-2 border-t border-ivory-100"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[180px] py-3 px-4 min-h-[44px] rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-semibold flex items-center justify-center gap-2 transition"><i data-lucide="message-circle" class="w-4 h-4"></i>Enquire for ${name}</a><a href="tel:${escapeHtml(HOTEL_CONFIG.displayPhone.replace(/[^0-9+]/g, ''))}" class="py-3 px-4 min-h-[44px] inline-flex items-center justify-center rounded-xl border border-forest-900/20 text-forest-900 hover:bg-ivory-100 text-xs font-semibold transition">Call Desk</a></div></div></div>`;
+            return `<div class="bg-white rounded-2xl overflow-hidden border border-ivory-200 shadow-sm flex flex-col"><div class="aspect-[16/10] overflow-hidden bg-ivory-200"><img src="${img}" alt="${name}" class="w-full h-full object-cover" decoding="async"></div><div class="p-6 flex-1 flex flex-col justify-between space-y-5"><div><div class="flex flex-wrap items-baseline justify-between gap-2"><h2 class="text-xl font-bold text-forest-900">${name}</h2><div class="text-right"><span class="text-lg font-bold text-terracotta-600">${rate}</span><span class="text-xs text-forest-600"> per night</span></div></div><p class="text-xs text-forest-600 mt-1">${occ} • ${bed}</p><p class="text-sm text-forest-700 mt-3 leading-relaxed">${summary}</p><div class="flex flex-wrap gap-2 mt-4">${perks}</div></div><div class="flex flex-wrap items-center gap-3 pt-2 border-t border-ivory-100"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[180px] py-3 px-4 min-h-[44px] rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-white text-xs font-semibold flex items-center justify-center gap-2 transition"><i data-lucide="message-circle" class="w-4 h-4"></i>Enquire for ${name}</a><a href="tel:${escapeHtml(HOTEL_CONFIG.displayPhone.replace(/[^0-9+]/g, ''))}" class="py-3 px-4 min-h-[44px] inline-flex items-center justify-center rounded-xl border border-forest-900/20 text-forest-900 hover:bg-ivory-100 text-xs font-semibold transition">Call Desk</a></div></div></div>`;
         }).join('');
     }
 
@@ -335,17 +315,11 @@ function setupHotelConfig() {
     document.querySelectorAll('[data-hotel-name]').forEach(el => el.textContent = VILLA_CONFIG.name);
     document.querySelectorAll('[data-villa-location]').forEach(el => el.textContent = VILLA_CONFIG.location);
     document.querySelectorAll('[data-villa-phone]').forEach(el => el.textContent = VILLA_CONFIG.displayPhone);
-    document.querySelectorAll('[data-villa-email]').forEach(el => el.textContent = VILLA_CONFIG.email);
-    document.querySelectorAll('[data-check-in]').forEach(el => el.textContent = VILLA_CONFIG.checkIn);
-    document.querySelectorAll('[data-check-out]').forEach(el => el.textContent = VILLA_CONFIG.checkOut);
-    document.querySelectorAll('[data-wifi-name]').forEach(el => el.textContent = VILLA_CONFIG.wifiName);
-    document.querySelectorAll('[data-wifi-password]').forEach(el => el.textContent = VILLA_CONFIG.wifiPassword);
-
     document.querySelectorAll('[data-call-villa]').forEach(el => {
         el.href = `tel:+${VILLA_CONFIG.whatsappNumber}`;
     });
 
-    const map = document.querySelector('[title="GYPSY Abode Location Map"]') || document.querySelector('[title="Satara Location Map"]');
+    const map = document.querySelector('[title="Kalani Farms Location Map"]');
     if (map) map.setAttribute('data-src', VILLA_CONFIG.googleMapsEmbedUrl);
 }
 
@@ -358,7 +332,7 @@ function setupVillaSharingTools() {
     const share = document.querySelector('[data-share-villa]');
     if (share) {
         const siteUrl = `${window.location.origin}${window.location.pathname}`;
-        const text = `Stay at ${VILLA_CONFIG.name} in Bhilar, Panchgani. ${VILLA_CONFIG.tagline}. View details: ${siteUrl}`;
+        const text = `Stay at ${VILLA_CONFIG.name} in Panchgani. ${VILLA_CONFIG.tagline}. View details: ${siteUrl}`;
         share.href = `https://wa.me/?text=${encodeURIComponent(text)}`;
     }
 
@@ -366,27 +340,17 @@ function setupVillaSharingTools() {
     vcardButton?.addEventListener('click', event => {
         event.preventDefault();
         const siteUrl = `${window.location.origin}${window.location.pathname}`;
-        const vcard = ['BEGIN:VCARD','VERSION:3.0',`FN:${VILLA_CONFIG.name}`,`ORG:${VILLA_CONFIG.name}`,`TEL;TYPE=CELL:+91${VILLA_CONFIG.whatsappNumber.slice(2)}`,`EMAIL:${VILLA_CONFIG.email}`,`ADR;TYPE=WORK:;;${VILLA_CONFIG.location};;;`,`URL:${siteUrl}`,'NOTE:Private 3 BHK heated-pool villa in Bhilar, Panchgani.','END:VCARD'].join('\r\n');
+        const vcard = ['BEGIN:VCARD','VERSION:3.0',`FN:${VILLA_CONFIG.name}`,`ORG:${VILLA_CONFIG.name}`,`TEL;TYPE=CELL:+91${VILLA_CONFIG.whatsappNumber.slice(2)}`,`ADR;TYPE=WORK:;;${VILLA_CONFIG.location};;;`,`URL:${siteUrl}`,'NOTE:5 BHK luxury villa in Panchgani.','END:VCARD'].join('\r\n');
         const url = URL.createObjectURL(new Blob([vcard], { type: 'text/vcard;charset=utf-8' }));
         const link = document.createElement('a');
         link.href = url;
-        link.download = 'GYPSY-Abode-Pool-Villa.vcf';
+        link.download = 'Kalani-Farms.vcf';
         document.body.appendChild(link);
         link.click();
         link.remove();
         URL.revokeObjectURL(url);
     });
 
-    const wifiButton = document.querySelector('[data-copy-wifi]');
-    wifiButton?.addEventListener('click', async () => {
-        const copied = await copyToClipboard(VILLA_CONFIG.wifiPassword);
-        wifiButton.textContent = copied ? 'Copied!' : `Password: ${VILLA_CONFIG.wifiPassword}`;
-        wifiButton.classList.toggle('is-copied', copied);
-        setTimeout(() => {
-            wifiButton.textContent = 'Copy Wi-Fi Password';
-            wifiButton.classList.remove('is-copied');
-        }, 2200);
-    });
 }
 
 function showFormError(errorEl, message, focusEl) {
@@ -538,7 +502,7 @@ function setupWhatsAppActions() {
             checkInEl,
             checkOutEl,
             guestsEl,
-            maxGuests: 12,
+            maxGuests: 15,
         });
         if (error) {
             showFormError(quickError, error, focusEl);
@@ -594,7 +558,7 @@ function setupWhatsAppActions() {
             checkInEl,
             checkOutEl,
             guestsEl,
-            maxGuests: 20,
+            maxGuests: 15,
         });
         if (error) {
             showFormError(contactError, error, focusEl);
